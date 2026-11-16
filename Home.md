@@ -122,7 +122,7 @@ Cybernetics is an applied scientific discipline that studies how humans, through
 Cybermedicine is an interdisciplinary field that integrates computer science, internet and network technologies, wired and wireless communications, mechanics, electronics, robotics, and data processing software. It applies these technologies—either in whole or in part—to the diagnosis, treatment, and monitoring of humans and other living organisms.  
 — *Mehmet Keçeci, 15.01.2014* [132, 174, 240, 242]
 
-## Bioinformatics (Biyoinformatik, Bioinformatyka)  
+## Bioinformatics (Biyoenformatik, Bioinformatyka)  
 Bioinformatics is a scientific discipline that enables us to better understand the nature and reality of biological systems. It involves the collection, processing, interpretation, and analysis of biological data within virtual (in silico), experimental (in vitro), and living (in vivo) environments. By identifying problems and developing solutions, bioinformatics helps make sense of complex biological information.  
 — *Mehmet Keçeci, 21.03.2015* [132, 240, 242]
 
